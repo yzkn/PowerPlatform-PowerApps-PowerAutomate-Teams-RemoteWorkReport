@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>1</isdefault>
+    <savedqueryid>{b40b56ab-adf5-449e-84a6-a6f25a2f8a85}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="ya_id" select="1" icon="1" preview="1">
+        <row name="result" id="ya_remoteworkreportdetailid">
+          <cell name="ya_datetime" width="154" />
+          <cell name="ya_description" width="300" />
+          <cell name="ya_progress" width="291" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>0</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical">
+        <entity name="ya_remoteworkreportdetail">
+          <attribute name="ya_remoteworkreportdetailid" />
+          <filter type="and">
+            <condition attribute="statecode" operator="eq" value="0" />
+          </filter>
+          <attribute name="ya_datetime" />
+          <attribute name="ya_description" />
+          <attribute name="ya_progress" />
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="アクティブなRemoteWorkReportDetails" languagecode="1041" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>
